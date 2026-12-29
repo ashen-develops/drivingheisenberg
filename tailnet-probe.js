@@ -14,7 +14,7 @@
  * and any failure (network error or timeout) means "not on the tailnet".
  *
  * Note: 100.66.x.x (Tailscale CGNAT) is not routable on the public internet,
- * so non-tailnet visitors always hit the timeout path — that's the detection.
+ * so non-tailnet visitors always hit the timeout path - that's the detection.
  */
 (function () {
     'use strict';

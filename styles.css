@@ -1,4 +1,4 @@
-/* styles.css — bare-bones boilerplate */
+/* styles.css - bare-bones boilerplate */
 
 /* Minimal reset */
 *,
@@ -50,7 +50,37 @@ h6 {
 /* Basic page layout */
 body {
     font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    color: #1a1a1a;
-    background: #ffffff;
+    color: #84c9db;
+    background: #000000;
     padding: 2rem;
+    align-items: center;
+    text-align: center;
+    margin: 0 20%;
+}
+
+h1 {
+    background:rgb(6, 50, 60);
+}
+
+img {
+    align-items: center;
+    margin: 0 auto;
+
+}
+
+.service-grid {
+    display: block;
+    list-style: none;
+    margin: auto auto 20px auto;
+}
+.service-grid li {
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 10px;
+    background:#00601b;
+    padding: 10px;
+    border-radius: 15%;
+}
+.service-grid :visited {
+    color:#98fdb5
 }
