@@ -5,10 +5,35 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
     <h1>The Driving Heisenburg: Coming Soon</h1>
     <img src="./media/heis.jpg">
-    
+
+    <!-- Shown when the visitor can reach the tailnet (data-tailnet="connected") -->
+    <section data-tailnet-view="connected" hidden>
+        <h2>Services</h2>
+        <ul>
+            <li><a href="https://image.thedrivingheisenberg.com">Photos</a></li>
+            <li><a href="http://music.thedrivingheisenberg.com">Music</a></li>
+            <li><a href="https://drive.thedrivingheisenberg.com">Docs</a></li>
+            <li><a href="https://poob.thedrivingheisenberg.com">Poob</a></li>
+            <li><a href="http://rom.thedrivingheisenberg.com">Games</a></li>
+        </ul>
+    </section>
+
+    <!-- Shown when the visitor cannot reach the tailnet (data-tailnet="blocked") -->
+    <section data-tailnet-view="blocked" hidden>
+        <p>Either:</p>
+            <ul>
+                <li>need to connect to be able to see the apps</li>
+                <li>you got here by accident</li>
+                <li>The Driving Heisenberg is offline for maintenance</li>
+            </ul>
+            <p>Please reach out to me if you know me and I can give you instructions on how to join.</p>
+    </section>
+
+    <script src="./tailnet-probe.js"></script>
 </body>
 </html>
